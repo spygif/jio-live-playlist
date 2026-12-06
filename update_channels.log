@@ -423,3 +423,20 @@
 [2026-12-05 23:43:25] =================================================================
 [2026-12-05 23:43:25]   Update Complete! Master playlist is fully synchronized.
 [2026-12-05 23:43:25] =================================================================
+[2026-12-06 05:20:27] =================================================================
+[2026-12-06 05:20:27]   Jio STB Master Playlist Auto-Updater (India + UK + US Lineup)
+[2026-12-06 05:20:27] =================================================================
+[2026-12-06 05:20:27] [*] Loaded current master playlist: 649 channels
+[2026-12-06 05:20:27] [*] Fetching latest updates from aria-tv/aria on GitHub...
+[2026-12-06 05:20:27]     + Fetched 2032 channels from aria+.m3u
+[2026-12-06 05:20:27]     + Fetched 224 channels from aria.m3u
+[2026-12-06 05:20:27] [*] Filtered candidate channels from Aria: 378
+[2026-12-06 05:20:27] [*] Probing candidate streams live (concurrent health check)...
+[2026-12-06 05:20:40] [*] Verified working Aria channels: 78
+[2026-12-06 05:20:40] [*] Channels refreshed with newer live URLs: 0
+[2026-12-06 05:20:40] [*] Total channels in master playlist: 649
+[2026-12-06 05:20:40] [✓] Saved updated master playlist to /home/runner/work/jio-live-playlist/jio-live-playlist/playlist.m3u
+[2026-12-06 05:20:40] [✓] Cloud mode: Master playlist saved to repository. Ready for remote streaming.
+[2026-12-06 05:20:40] =================================================================
+[2026-12-06 05:20:40]   Update Complete! Master playlist is fully synchronized.
+[2026-12-06 05:20:40] =================================================================
