@@ -872,7 +872,7 @@ http://107.167.16.138/zeezesthd/index.m3u8?token=test
 #EXTINF:-1 tvg-id="BBC.ALBA.HD.uk" tvg-name="BBC ALBA" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-kingdom/bbc-alba-uk.png" group-title="UK BBC & Public",BBC ALBA
 https://biptv.s.gy/bbcalbauk
 #EXTINF:-1 tvg-id="BBC.Four.HD.uk" tvg-name="BBC Four" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-kingdom/bbc-four-uk.png" group-title="UK BBC & Public",BBC Four
-https://biptv.s.gy/bbc4cbeebiesuk
+https://n-5-2.eu.cdn-redge.media/livehls/oeu/mt/live/bbc_four/live.livx/playlist.m3u8
 #EXTINF:-1 tvg-id="BBCScotlandHD.uk" tvg-name="BBC Scotland" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-kingdom/bbc-scotland-uk.png" group-title="UK BBC & Public",BBC Scotland
 https://biptv.s.gy/bbcscotlanduk
 #EXTINF:-1 tvg-id="BBC.Three.HD.uk" tvg-name="BBC Three" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-kingdom/bbc-three-uk.png" group-title="UK BBC & Public",BBC Three
@@ -1081,8 +1081,8 @@ http://4.30.180.36:8420/cbs/index.m3u8?token=test
 http://4.30.180.36:8420/abc/index.m3u8?token=test
 #EXTINF:-1 tvg-id="TV Land" tvg-name="TV Land" group-title="US Entertainment",TV Land
 http://nocable.cc:8080/Darrenshannon76@2.0/Darrenshannon76@2.0/46696
-#EXTINF:-1 tvg-id="Start TV" tvg-name="Start TV" group-title="US Entertainment",Start TV
-http://4.30.180.36:8420/starttv/index.m3u8?token=test
+#EXTINF:-1 tvg-id="Start TV" tvg-name="Start TV" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-states/start-tv-us.png" group-title="US Entertainment",Start TV
+https://sr-live-weigel1.akamaized.net/out/v1/19c162fd92464eafa0bc374d6447de6d/index_5.m3u8
 #EXTINF:-1 tvg-id="Cozi TV" tvg-name="Cozi TV" group-title="US Entertainment",Cozi TV
 http://4.30.180.36:8420/cozitv/index.m3u8?token=test
 #EXTINF:-1 tvg-id="Big Ten Network" tvg-name="Big Ten Network" group-title="US Sports",Big Ten Network
