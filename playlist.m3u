@@ -555,10 +555,10 @@ https://raw.githubusercontent.com/amazeyourself/adaptive-streams/refs/heads/main
 https://da86m1sqpm3o0.cloudfront.net/28072023/smil:colorsme.smil/playlist.m3u8
 #EXTINF:-1 tvg-id="Colors.in" tvg-name="Colors Rishtey Americas" tvg-logo="http://eja.tv/snaps/1426431b6f9ea6522c684504715330c2c55d666df04f0f6f72866b8f9a2dd174.png" group-title="Hindi Entertainment",Colors Rishtey Americas
 https://manatv.akamaized.net/090823/smil:ristheyamerica.smil/playlist.m3u8
-#EXTINF:-1 tvg-id="Dangal2.in" tvg-name="Dangal 2" tvg-logo="https://iptv-epg.org/images/tFgF_iLeBbfPIosxT2OdKEop1AM8sP6gNyXn9BcgG860Ibk8bS3D-8L6e3nvQlsTIyI29XEQGO58fTOegCFhlzNtfXJ4qKcbbU_gdw0SEg" group-title="Hindi Entertainment",Dangal 2
-http://107.167.16.138/Dangal2/index.m3u8?token=test&checkedby:iptvcat.com
-#EXTINF:-1 tvg-id="Dangal 2" tvg-name="Dangal 2" group-title="Hindi Entertainment",Dangal 2
-https://live-dangal2.akamaized.net/liveabr/playlist.m3u8
+#EXTINF:-1 tvg-id="Dangal2.in" tvg-name="Dangal 2" tvg-logo="https://yt3.googleusercontent.com/japXVQja8gZVLR3B0p7dPjugGa9Dt-eIAlcCtJGFnQfRcoaGQnTsDF4qFdwrtoe2OBxZ54dzA48=s900-c-k-c0x00ffffff-no-rj" group-title="Hindi Entertainment",Dangal 2
+http://103.168.8.174:9999/stream/channelid/201607278?profile=pass
+#EXTINF:-1 tvg-id="Dangal 2" tvg-name="Dangal 2" tvg-logo="https://yt3.googleusercontent.com/japXVQja8gZVLR3B0p7dPjugGa9Dt-eIAlcCtJGFnQfRcoaGQnTsDF4qFdwrtoe2OBxZ54dzA48=s900-c-k-c0x00ffffff-no-rj" group-title="Hindi Entertainment",Dangal 2
+http://103.168.8.174:9999/stream/channelid/201607278?profile=pass
 #EXTINF:-1 tvg-id="Dangal.in" tvg-name="Dangal TV" tvg-logo="https://iptv-epg.org/images/fatXJB7MgQOGV0vfgrs8LsiDxxXFmhMrqr8n_wl5R8UGlhiYy5DlmSTPkOzYNTztV9s4ui2sw8uz_nyRH4FPF2CadDRzlRVt43bFW2EA" group-title="Hindi Entertainment",Dangal TV
 https://cdn.pishow.tv/ott/live/1141/master.m3u8
 #EXTINF:-1 tvg-id="Dangal TV HD" tvg-name="Dangal TV HD" group-title="Hindi Entertainment",Dangal TV HD
