@@ -1123,8 +1123,8 @@ https://jmp2.uk/plu-65453f30085df200085883d8.m3u8
 http://23.237.104.106:8080/USA_BOUNCE/index.m3u8
 #EXTINF:-1 tvg-id="AWE International" tvg-name="AWE International" group-title="US Entertainment",AWE International
 https://a-cdn.klowdtv.com/live1/aweint/playlist.m3u8
-#EXTINF:-1 tvg-id="Oxygen True Crimes" tvg-name="Oxygen True Crimes" group-title="US Documentaries",Oxygen True Crimes
-http://nocable.cc:8080/Darrenshannon76@2.0/Darrenshannon76@2.0/9245
+#EXTINF:-1 tvg-id="Oxygen True Crimes" tvg-name="Oxygen True Crimes" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/main/countries/united-states/oxygen-us.png" group-title="US Documentaries",Oxygen True Crimes
+https://cms.futuretvnow.com:443/play/K4y7mzMKrJUPeBwo2h98L4W-HCIJD2VSjvH6wrG2AIc/ts
 #EXTINF:-1 tvg-id="Capital City Connection Montgomery" tvg-name="Capital City Connection Montgomery" group-title="US Entertainment",Capital City Connection Montgomery
 https://capitalcityconnection.cablecast.tv/live/stream-1/live.m3u8
 #EXTINF:-1 tvg-id="Bloomberg TV Live Event" tvg-name="Bloomberg TV Live Event" group-title="US News",Bloomberg TV Live Event
