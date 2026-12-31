@@ -1047,8 +1047,8 @@ https://tastemade-tdint-rakuten.amagi.tv/playlist.m3u8
 http://38.96.178.205/SONYHD/index.m3u8
 #EXTINF:-1 tvg-id="Discovery.HD.uk" tvg-name="Discovery" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/united-kingdom/discovery-channel-uk.png" group-title="UK Entertainment",Discovery
 https://biptv.s.gy/discoveryuk
-#EXTINF:-1 tvg-id="Cartoonito.uk tvg-logo=" tvg-name="Cartoonito" tvg-logo="tvg-name=" group-title="Kids",Cartoonito
-http://204.52.191.254:80/play/live.php?mac=00:1A:79:E6:15:73&stream=162238&extension=ts
+#EXTINF:-1 tvg-id="Cartoonito.uk tvg-logo=" tvg-name="Cartoonito" tvg-logo="https://cdn.iptvboss.pro/logos/UK/Cartoonito.uk.png" group-title="Kids",Cartoonito
+http://platinumxmedia.xyz/Limitless_discord/jKJvVnMHB6mhwrqBRwhCumNLJDUSAt/67.m3u8
 #EXTINF:-1 tvg-id="STV.uk" tvg-name="STV" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/united-kingdom/stv-uk.png" group-title="UK Entertainment",STV
 https://csm-e-stv-eb.tls1.yospace.com/csm/extlive/stv01,prd-ml-stv-edi-subs.m3u8
 #EXTINF:-1 tvg-id="Great! Romance/Great! Christmas" tvg-name="Great! Romance/Great! Christmas" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/united-kingdom/great-romance-uk.png" group-title="UK Entertainment",Great! Romance/Great! Christmas
